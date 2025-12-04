@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RF5 - Consulta de Ganancias | EcoMarket</title>
+    <link rel="stylesheet" href="../css/consultarganancias.css">
+    <script src="../js/consultarganancias.js"></script>
+    
+   
+
+</head>
+<body onload="inicializarReporte()">
+    
+    
+    <header>
+        <h1>📊 Consulta y Gráficos de Ganancias (RF5)</h1>
+        <p>Permite la consulta de ganancias por mes y por producto.</p>
+    </header>
+    
+    <main class="contenedor-principal">
+        
+        <section class="controles-reporte">
+            <h2>Gestión de Datos</h2>
+            <p>Si la tabla está vacía, utilice el botón de prueba. Requiere productos en RF2.</p>
+            <button onclick="generarDatosDePrueba()">Generar Datos de Venta de Prueba</button>
+            <button onclick="inicializarReporte()">Actualizar Reporte</button>
+        </section>
+
+        <hr>
+        
+        <section class="reporte-mensual">
+            <h2>Ganancias Acumuladas por Mes (Simulación Gráfica)</h2>
+            <div id="reporteMesContainer">
+                <p>Cargando reporte mensual...</p>
+            </div>
+        </section>
+
+        <hr>
+
+        <section class="reporte-producto">
+            <h2>Ganancias por Producto</h2>
+            <div id="reporteProductoContainer">
+                <p>Cargando reporte por producto...</p>
+            </div>
+        </section>
+        
+    </main>
+</body>
+</html>

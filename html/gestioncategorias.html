@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RF1 - Gestión de Categorías | EcoMarket</title>
+     <link rel="stylesheet" href="../css/gestioncategorias.css">
+    <script src="../js/gestioncategorias.js"></script>
+
+    </head>
+<body onload="cargarTablaCategorias()">
+   
+    
+    <header>
+        <h1>🌱 Gestión de Categorías</h1>
+        <p>Permite gestionar las categorías de productos ecológicos (Guardar, Actualizar, Eliminar, Consultar).</p>
+    </header>
+    
+    <main class="contenedor-principal">
+        
+        <section class="formulario-container">
+            <h2>Datos de la Categoría</h2>
+            <form id="categoriaForm">
+                
+                <label for="idCategoria">Identificación de Categoría (ID):</label>
+                <input type="text" id="idCategoria" required placeholder="ID Numérico" pattern="[0-9]+" title="Solo números">
+                
+                <label for="nombreCategoria">Nombre de la Categoría:</label>
+                <input type="text" id="nombreCategoria" required placeholder="Ej: Abarrotes, Limpieza, etc.">
+
+            </form>
+            
+            <div class="botones-crud">
+                <button class="btn-guardar" onclick="guardar()">Guardar</button>
+                <button class="btn-actualizar" onclick="actualizar()">Actualizar</button>
+                <button class="btn-eliminar" onclick="eliminar()">Eliminar</button>
+                <button class="btn-consultar" onclick="consultar()">Consultar</button>
+                <button class="btn-limpiar" onclick="limpiarFormulario()">Limpiar</button>
+            </div>
+        </section>
+
+        <section class="tabla-container">
+            <h2>Listado de Categorías</h2>
+            <div id="tablaCategoriasContainer">
+            </div>
+        </section>
+        
+    </main>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RF3 - Gestión de Carrito | EcoMarket</title>
+    <link rel="stylesheet" href="..//css/gestioncarrito.css">
+    <script src="../js/gestioncarrito.js"></script>
+
+</head>
+<body onload="cargarCarrito()">
+    
+    
+    <header>
+        <h1>🛒 Gestión de Carrito</h1>
+        <p>Simulación de la compra de productos del catálogo.</p>
+    </header>
+    
+    <main class="contenedor-principal">
+        
+        <section class="agregar-container">
+            <h2>Agregar Producto</h2>
+            <p>Ingrese el ID y la Cantidad para simular agregar un producto del catálogo (RF2).</p>
+            <form id="agregarForm">
+                <label for="idProductoCarrito">ID de Producto (De catálogo RF2):</label>
+                <input type="text" id="idProductoCarrito" required placeholder="Ej: PROD001">
+                
+                <label for="cantidadProducto">Cantidad a Añadir:</label>
+                <input type="number" id="cantidadProducto" required min="1" value="1">
+                
+                <button type="button" onclick="agregarAlCarrito()">Añadir al Carrito</button>
+            </form>
+        </section>
+
+        <hr>
+        
+        <section class="carrito-container">
+            <h2>Contenido del Carrito</h2>
+            
+            <div id="tablaCarritoContainer">
+                <p>El carrito está vacío.</p>
+            </div>
+
+            <div class="totales-resumen">
+                <h3>Resumen de la Compra</h3>
+                <p>Total General: <strong id="totalGeneralDisplay">$0.00</strong></p>
+            </div>
+            
+            <div class="botones-gestion">
+                <button class="btn-vaciar" onclick="vaciarCarrito()">Vaciar Carrito</button>
+                <button class="btn-simular" onclick="alert('Simulando proceso de pago...')">Simular Compra</button>
+            </div>
+        </section>
+        
+    </main>
+</body>
+</html>

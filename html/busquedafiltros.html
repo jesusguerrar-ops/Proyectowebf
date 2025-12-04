@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RF4 - Búsqueda y Filtros | EcoMarket</title>
+    <link rel="stylesheet" href="../css/busquedafiltros.css">
+    <script src="../js/busquedafiltros.js"></script>
+    
+
+</head>
+<body onload="inicializarBusqueda()">
+    
+    
+    <header>
+        <h1>🔍 Catálogo de Productos (RF4)</h1>
+        <p>Busca y filtra productos ecológicos por palabra clave, categoría y etiquetas.</p>
+    </header>
+    
+    <main class="contenedor-principal">
+        
+        <section class="filtros-container">
+            <h2>Filtros de Búsqueda</h2>
+            
+            <div class="control-busqueda">
+                <label for="busquedaPalabra">Buscar por Nombre o Descripción:</label>
+                <input type="text" id="busquedaPalabra" placeholder="Ej: Bambú, limpieza..." oninput="aplicarFiltros()">
+            </div>
+            
+            <div class="control-filtros">
+                <label for="filtroCategoria">Filtrar por Categoría:</label>
+                <select id="filtroCategoria" onchange="aplicarFiltros()">
+                    <option value="">Todas las Categorías</option>
+                    </select>
+                
+                <label for="filtroEtiqueta">Filtrar por Etiqueta Ecológica:</label>
+                <select id="filtroEtiqueta" onchange="aplicarFiltros()">
+                    <option value="">Todas las Etiquetas</option>
+                    <option value="Orgánico">Orgánico</option>
+                    <option value="Biodegradable">Biodegradable</option>
+                    <option value="Vegano">Vegano</option>
+                </select>
+            </div>
+        </section>
+
+        <hr>
+        
+        <section class="resultados-container">
+            <h2>Resultados del Catálogo</h2>
+            <div id="tablaResultadosContainer">
+                <p>Cargando productos...</p>
+            </div>
+        </section>
+        
+    </main>
+</body>
+</html>

@@ -1,0 +1,144 @@
+* 
+{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #ecfdf5;
+    color: #1f2937;
+    line-height: 1.5;
+}
+
+header {
+    background-color: #16a34a;
+    color: #ffffff;
+    padding: 24px 32px 22px;
+    border-bottom: 4px solid #0f5132;
+    box-shadow: 0 8px 20px rgba(16, 94, 50, 0.35);
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+header img {
+    width: 48px;
+    height: 48px;
+}
+
+header h1 {
+    font-size: 2rem;
+    letter-spacing: 0.02em;
+}
+
+header p {
+    font-size: 0.98rem;
+    margin-top: 4px;
+}
+
+main {
+    max-width: 1050px;
+    margin: 28px auto 40px;
+    padding: 0 18px;
+}
+
+.seccion-panel {
+    background-color: #ffffff;
+    border: 1px solid #bbf7d0;
+    border-radius: 12px;
+    padding: 18px 20px 20px;
+    box-shadow: 0 10px 25px rgba(15, 118, 75, 0.08);
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 1.5rem;
+    color: #166534;
+    margin-bottom: 10px;
+}
+
+.descripcion {
+    font-size: 0.98rem;
+    margin-bottom: 14px;
+}
+
+.botones-acciones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+button,
+input[type="button"],
+input[type="submit"] {
+    padding: 8px 16px;
+    border-radius: 999px;
+    border: none;
+    background-color: #16a34a;
+    color: #ffffff;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(16, 94, 50, 0.35);
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #bbf7d0;
+    margin: 18px 0;
+}
+
+.bloque-grafico {
+    margin-top: 8px;
+    background-color: #f9fffb;
+    border-radius: 10px;
+    border: 1px dashed #bbf7d0;
+    padding: 14px 16px;
+    min-height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #4b5563;
+    font-size: 0.97rem;
+}
+
+@media (max-width: 640px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 18px 20px;
+    }
+
+    .botones-acciones {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    button,
+    input[type="button"],
+    input[type="submit"] {
+        width: 100%;
+    }
+
+    .contenedor-principal {
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+        }
+        .reporte-mensual div[style*="width"] {
+            background-color: #4CAF50; 
+            height: 20px;
+            margin: 5px 0;
+            transition: width 0.5s;
+        }
+        table {
+            border-collapse: collapse;
+        }
+        th, td {
+            padding: 8px;
+            text-align: left;
+        }
+}

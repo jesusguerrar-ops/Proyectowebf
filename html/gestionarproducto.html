@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RF2 - Gestión de Productos | EcoMarket</title>
+    <link rel="stylesheet" href="../css/gestionarproducto.css">
+    <script src="../js/gestionarproducto.js"></script>
+
+</head>
+<body onload="cargarTablaProductos()">
+    
+    
+    <header>
+        <h1>🛒 Gestión de Productos (RF2)</h1>
+        <p>Permite gestionar el catálogo de productos ecológicos (Guardar, Actualizar, Eliminar, Consultar).</p>
+    </header>
+    
+    <main class="contenedor-principal">
+        
+        <section class="formulario-container">
+            <h2>Datos del Producto</h2>
+            <form id="productoForm">
+                
+                <label for="idProducto">ID de Producto:</label>
+                <input type="text" id="idProducto" required placeholder="Ej: PROD001">
+                
+                <label for="nombreProducto">Nombre:</label>
+                <input type="text" id="nombreProducto" required placeholder="Ej: Cepillo de Bambú">
+
+                <label for="descripcionProducto">Descripción:</label>
+                <textarea id="descripcionProducto" required placeholder="Descripción detallada del producto."></textarea>
+                
+                <label for="categoriaProducto">Categoría (RF1):</label>
+                <input type="text" id="categoriaProducto" required placeholder="Ej: Higiene Personal">
+
+                <label for="costoProducto">Costo Unitario:</label>
+                <input type="number" id="costoProducto" required min="0.01" step="0.01" placeholder="Ej: 5.50">
+
+                <label for="precioProducto">Precio de Venta:</label>
+                <input type="number" id="precioProducto" required min="0.01" step="0.01" placeholder="Ej: 10.00">
+                
+                <label>Etiquetas Ecológicas (Opcional):</label>
+                <div>
+                    <input type="checkbox" id="etiquetaOrganico" value="Orgánico">
+                    <label for="etiquetaOrganico">Orgánico</label>
+                    <input type="checkbox" id="etiquetaBiodegradable" value="Biodegradable">
+                    <label for="etiquetaBiodegradable">Biodegradable</label>
+                    <input type="checkbox" id="etiquetaVegano" value="Vegano">
+                    <label for="etiquetaVegano">Vegano</label>
+                </div>
+
+                <label for="estadoProducto">Estado:</label>
+                <select id="estadoProducto" required>
+                    <option value="" disabled selected>Seleccione un estado</option>
+                    <option value="Activo">Activo</option>
+                    <option value="Inactivo">Inactivo</option>
+                </select>
+
+            </form>
+            
+            <div class="botones-crud">
+                <button class="btn-guardar" onclick="guardar()">Guardar</button>
+                <button class="btn-actualizar" onclick="actualizar()">Actualizar</button>
+                <button class="btn-eliminar" onclick="eliminar()">Eliminar</button>
+                <button class="btn-consultar" onclick="consultar()">Consultar por Nombre</button>
+                <button class="btn-limpiar" onclick="limpiarFormulario()">Limpiar</button>
+            </div>
+        </section>
+
+        <section class="tabla-container">
+            <h2>Listado de Productos</h2>
+            <div id="tablaProductosContainer">
+            </div>
+        </section>
+        
+    </main>
+</body>
+</html>
